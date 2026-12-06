@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>HOSPITALMANAGEMENT</title>
+</head>
+<body>
+<form action="add_employee.php" method="post">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required>
+    <br><br>
+    <label for="position">Position:</label>
+    <input type="text" id="position" name="position" required>
+    <br><br>
+    <label for="department">Department:</label>
+    <input type="text" id="department" name="department" required>
+    <br><br>
+    <label for="join_date"> Date Of Joining:</label>
+    <input type="date" id="join_date" name="join_date" required>
+    <br><br>
+    <label for="dob">Date of Birth:</label>
+    <input type="date" id="dob" name="dob" required>
+    <br><br>
+    <label for="salary">Salary:</label>
+    <input type="number" id="salary" name="salary" required>
+    <br><br>    
+    <label for="contact">Contact:</label>
+    <input type="text" id="contact" name="contact" required>
+    <br><br>
+    <input type="submit" value="Add Employee">
+</form>
+<table border="1">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Date of Birth</th>
+            <th>Gender</th>
+            <th>Contact</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>praveen</td>
+            <td>2007-09-12</td>
+            <td>Male</td>
+            <td>1234567890</td>
+        </tr>
+        <tr>
+            <td>sanjay</td>
+            <td>2007-08-13</td>
+            <td>Male</td>
+            <td>8807505341</td>
+        </tr>
+    </tbody>
+</table>
+<h2>BILLING</h2>
+<form action="add_billing.php" method="post">
+    <label for="patient_name">Patient Name:</label>
+    <input type="text" id="patient_name" name="patient_name" required>
+    <br><br>
+    <label for="amount">Amount:</label>
+    <input type="number" id="amount" name="amount" required>
+    <br><br>
+    <label for="date">Date:</label>
+    <input type="date" id="date" name="date" required>
+    <br><br>
+    <label for="doctor_name">Doctor Name:</label>
+    <input type="text" id="doctor_name" name="doctor_name" required>
+    <input type="submit" value="Add Billing">
+</form>
+</body>
+</html>
